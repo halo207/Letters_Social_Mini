@@ -1,0 +1,20 @@
+# Letters Social Mini
+
+Ứng dụng bảng tin mini được xây dựng với React và Vite để thực hành
+Component, Props, State, `map()` và `useEffect`.
+
+## Chức năng
+
+- Hiển thị 5 bài viết mẫu.
+- Thích bài viết và cập nhật số lượt thích.
+- Ẩn hoặc hiện bảng tin.
+- Cập nhật tiêu đề tab theo số lượng bài viết.
+
+## Chạy dự án
+
+```sh
+npm install
+npm run dev
+```
+
+Mở địa chỉ localhost được hiển thị trong terminal.
