@@ -22,3 +22,5 @@ Mở địa chỉ localhost được hiển thị trong terminal.
 ## Bản trực tuyến
 
 https://halo207.github.io/Letters_Social_Mini/
+
+Mỗi lần đẩy thay đổi lên nhánh `main`, GitHub Actions sẽ build và cập nhật trang.
