@@ -18,3 +18,7 @@ npm run dev
 ```
 
 Mở địa chỉ localhost được hiển thị trong terminal.
+
+## Bản trực tuyến
+
+https://halo207.github.io/Letters_Social_Mini/
