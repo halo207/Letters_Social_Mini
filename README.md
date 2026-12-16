@@ -6,7 +6,7 @@ Component, Props, State, `map()` và `useEffect`.
 ## Chức năng
 
 - Hiển thị 5 bài viết mẫu.
-- Thích bài viết và cập nhật số lượt thích.
+- Thích bài viết, cập nhật số lượt thích và hiển thị hiệu ứng trái tim.
 - Ẩn hoặc hiện bảng tin.
 - Cập nhật tiêu đề tab theo số lượng bài viết.
 
